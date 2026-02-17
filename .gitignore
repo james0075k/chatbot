@@ -3,3 +3,8 @@
 *_ignore
 *.png
 generate_dataset.py
+venv/
+.venv/
+__pycache__/
+*.pyc
+chroma/
